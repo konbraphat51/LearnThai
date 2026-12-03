@@ -1,0 +1,22 @@
+{
+  "name": "learnthai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Skill-based adaptive Thai learning software (PWA) for Japanese-speaking adults.",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @learnthai/client dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
