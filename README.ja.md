@@ -19,6 +19,8 @@ LearnThai は、日本語を母語とする成人向けのタイ語学習アプ�
 
 2週間ごとの組み込みテストと、すべての操作を記録するイベントログで、学習者1人での実験（単一事例実験）を行えます。
 
+**公開版：** https://konbraphat51.github.io/LearnThai/ （スマホで開き、「ホーム画面に追加」で入れられます）
+
 設計書：[Docs/DesignSpec.ja.md](Docs/DesignSpec.ja.md) · アーキテクチャ：[Docs/Architecture.ja.md](Docs/Architecture.ja.md) · 教材パイプライン：[Docs/ContentPipeline.ja.md](Docs/ContentPipeline.ja.md)
 
 > 同梱の教材パックは **サンプル**（118語）です。自動照合は済んでいますが、**母語話者の確認はまだです**。音声は端末の読み上げ機能を使います（Azure TTS でパックを作った場合を除く）。
@@ -80,6 +82,15 @@ pnpm dev            # または pnpm dev:phone
 ```
 
 学習データは端末ごとにブラウザの IndexedDB に保存されます。別の端末へ移すときは、「設定 → ログの書き出し／読み込み」を使ってください。
+
+## デプロイ
+
+`main` に push すると `.github/workflows/DeployPages.yml` が実行されます。
+
+1. lint・テスト・ビルド
+2. `Packages/Client/dist` を GitHub Pages に公開
+
+プルリクエストでは、同じ検査とビルドだけを行い、公開はしません。ビルドは相対パスとハッシュ方式のルーティングを使うので、`/<リポジトリ名>/` 以下でも動きます。前提として、リポジトリの Settings → Pages で **Source** を **GitHub Actions** にしてください。
 
 ## 主なコマンド
 

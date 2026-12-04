@@ -159,3 +159,4 @@ export default {
 - ESLint `no-undef` is off for the client (TypeScript checks DOM globals).
 - Content packs are immutable once published: bump `Content/Seeds/PackMeta.json` version and run `uv run learnthai build` in `Pipeline/`; the build calls the Core annotator via `pnpm --dir Packages/Core run annotate`.
 - Docs: `Docs/DesignSpec.ja.md` is the authoritative original; `Docs/Architecture*.md` lists v0.1 deviations from the design — keep it in sync when behaviour changes.
+- Deployment: `.github/workflows/DeployPages.yml` deploys the client to GitHub Pages on push to `main` (PRs only build). Keep Vite `base: './'` and hash routing so the app works under `/LearnThai/`.

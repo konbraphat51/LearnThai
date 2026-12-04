@@ -12,6 +12,8 @@ Instead of drilling word lists in order, it keeps a separate estimate for each s
 
 Each daily 15–30 minute session is planned from those estimates. It contains high-variability phonetic training (HVPT), spaced-repetition cards, a tone-rule engine with step-by-step explanations, and a graded reader. A biweekly built-in assessment and a complete event log support single-learner experiments.
 
+**Live app:** https://konbraphat51.github.io/LearnThai/ (open it on a phone and use **Add to Home Screen**)
+
 Design: [Docs/DesignSpec.md](Docs/DesignSpec.md) · Architecture: [Docs/Architecture.md](Docs/Architecture.md) · Content pipeline: [Docs/ContentPipeline.md](Docs/ContentPipeline.md)
 
 > The bundled content pack is a **sample** (118 words). It was cross-checked automatically but has **not been reviewed by native speakers**. Audio uses the device's text-to-speech unless you build a pack with Azure TTS.
@@ -69,6 +71,15 @@ pnpm dev            # or: pnpm dev:phone
 ```
 
 Learning data stays in the browser's IndexedDB on each device. To move it to another device, use **Settings → Export / Import log**.
+
+## Deployment
+
+Pushing to `main` runs `.github/workflows/DeployPages.yml`:
+
+1. lint, test and build
+2. deploy `Packages/Client/dist` to GitHub Pages
+
+Pull requests run the same checks and build, without deploying. The build uses a relative base and hash routing, so it works under the `/<repo>/` subpath. Requirement: in repository Settings → Pages, set **Source** to **GitHub Actions**.
 
 ## Important commands
 
