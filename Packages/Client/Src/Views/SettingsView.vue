@@ -1,46 +1,48 @@
 <template>
   <div class="stack">
     <h1 class="settings__title">{{ $t('settings.title') }}</h1>
-    <section class="card stack">
-      <label class="settings__field">
-        <span>{{ $t('settings.language') }}</span>
-        <select :value="settings.uiLanguage" @change="changeUiLanguage(($event.target as HTMLSelectElement).value)">
-          <option value="en">English</option>
-          <option value="ja">日本語</option>
-        </select>
-      </label>
-      <label class="settings__field">
-        <span>{{ $t('settings.meaningLanguage') }}</span>
-        <select :value="settings.meaningLanguage" @change="updateSetting('meaningLanguage', ($event.target as HTMLSelectElement).value)">
-          <option value="ja">日本語</option>
-          <option value="en">English</option>
-        </select>
-      </label>
-      <label class="settings__field">
-        <span>{{ $t('settings.budget') }}</span>
-        <select :value="String(settings.budgetMinutes)" @change="updateSetting('budgetMinutes', Number(($event.target as HTMLSelectElement).value))">
-          <option v-for="minutes in budgets" :key="minutes" :value="String(minutes)">{{ $t('home.minutes', { n: minutes }) }}</option>
-        </select>
-      </label>
-      <label class="settings__field">
-        <span>{{ $t('settings.polite') }}</span>
-        <select :value="settings.politeParticle" @change="updateSetting('politeParticle', ($event.target as HTMLSelectElement).value)">
-          <option v-for="option in politeOptions" :key="option" :value="option">{{ $t(`settings.politeOptions.${option}`) }}</option>
-        </select>
-      </label>
-    </section>
-    <section class="card stack">
-      <h2 class="settings__subtitle">{{ $t('settings.data') }}</h2>
-      <p class="muted settings__hint">{{ $t('settings.dataHint') }}</p>
-      <button type="button" class="button button--block" @click="exportJson">{{ $t('settings.exportJson') }}</button>
-      <button type="button" class="button button--block" @click="exportCsv">{{ $t('settings.exportCsv') }}</button>
-      <label class="button button--block settings__import">
-        {{ $t('settings.import') }}
-        <input type="file" accept="application/json,.json" class="visually-hidden" @change="importJson" />
-      </label>
-      <p v-if="message" class="notice" role="status">{{ message }}</p>
-      <button type="button" class="button button--block settings__danger" @click="resetData">{{ $t('settings.reset') }}</button>
-    </section>
+    <div class="settings__grid">
+      <section class="card stack">
+        <label class="settings__field">
+          <span>{{ $t('settings.language') }}</span>
+          <select :value="settings.uiLanguage" @change="changeUiLanguage(($event.target as HTMLSelectElement).value)">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </label>
+        <label class="settings__field">
+          <span>{{ $t('settings.meaningLanguage') }}</span>
+          <select :value="settings.meaningLanguage" @change="updateSetting('meaningLanguage', ($event.target as HTMLSelectElement).value)">
+            <option value="ja">日本語</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <label class="settings__field">
+          <span>{{ $t('settings.budget') }}</span>
+          <select :value="String(settings.budgetMinutes)" @change="updateSetting('budgetMinutes', Number(($event.target as HTMLSelectElement).value))">
+            <option v-for="minutes in budgets" :key="minutes" :value="String(minutes)">{{ $t('home.minutes', { n: minutes }) }}</option>
+          </select>
+        </label>
+        <label class="settings__field">
+          <span>{{ $t('settings.polite') }}</span>
+          <select :value="settings.politeParticle" @change="updateSetting('politeParticle', ($event.target as HTMLSelectElement).value)">
+            <option v-for="option in politeOptions" :key="option" :value="option">{{ $t(`settings.politeOptions.${option}`) }}</option>
+          </select>
+        </label>
+      </section>
+      <section class="card stack">
+        <h2 class="settings__subtitle">{{ $t('settings.data') }}</h2>
+        <p class="muted settings__hint">{{ $t('settings.dataHint') }}</p>
+        <button type="button" class="button button--block" @click="exportJson">{{ $t('settings.exportJson') }}</button>
+        <button type="button" class="button button--block" @click="exportCsv">{{ $t('settings.exportCsv') }}</button>
+        <label class="button button--block settings__import">
+          {{ $t('settings.import') }}
+          <input type="file" accept="application/json,.json" class="visually-hidden" @change="importJson" />
+        </label>
+        <p v-if="message" class="notice" role="status">{{ message }}</p>
+        <button type="button" class="button button--block settings__danger" @click="resetData">{{ $t('settings.reset') }}</button>
+      </section>
+    </div>
     <section class="card stack">
       <h2 class="settings__subtitle">{{ $t('settings.about') }}</h2>
       <p class="muted settings__hint">{{ $t('settings.version', { app: appVersion, pack: store.ui.packVersion, events: store.ui.eventCount, recordings }) }}</p>
@@ -146,6 +148,19 @@ export default defineComponent({
 
 .settings__import {
   position: relative;
+}
+
+.settings__grid {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .settings__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
 }
 
 .settings__danger {

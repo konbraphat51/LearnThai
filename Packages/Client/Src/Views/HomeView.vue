@@ -6,18 +6,22 @@
     </header>
     <p v-if="!hasThaiVoice" class="notice">{{ $t('home.noThaiVoice') }}</p>
     <p v-if="isDraftContent" class="notice">{{ $t('home.draftContent') }}</p>
-    <div class="card stack">
-      <div class="home__budget" role="radiogroup" :aria-label="$t('settings.budget')">
-        <button v-for="minutes in budgets" :key="minutes" type="button" role="radio" class="home__budget-option" :class="{ 'home__budget-option--active': budget === minutes }" :aria-checked="budget === minutes" @click="chooseBudget(minutes)">{{ $t('home.minutes', { n: minutes }) }}</button>
+    <div class="home__body">
+      <div class="home__primary stack">
+        <div class="card stack">
+          <div class="home__budget" role="radiogroup" :aria-label="$t('settings.budget')">
+            <button v-for="minutes in budgets" :key="minutes" type="button" role="radio" class="home__budget-option" :class="{ 'home__budget-option--active': budget === minutes }" :aria-checked="budget === minutes" @click="chooseBudget(minutes)">{{ $t('home.minutes', { n: minutes }) }}</button>
+          </div>
+          <RouterLink class="button button--primary button--block home__start" :to="{ path: '/session', query: { minutes: String(budget) } }">{{ $t('home.start') }}</RouterLink>
+          <p class="muted home__due">{{ $t('home.dueToday', { n: dueCount }) }}</p>
+        </div>
+        <div v-if="isAssessmentDue" class="card stack">
+          <p class="home__assessment">{{ $t('home.assessmentDue') }}</p>
+          <RouterLink class="button button--block" to="/assessment">{{ $t('home.takeAssessment') }}</RouterLink>
+        </div>
       </div>
-      <RouterLink class="button button--primary button--block home__start" :to="{ path: '/session', query: { minutes: String(budget) } }">{{ $t('home.start') }}</RouterLink>
-      <p class="muted home__due">{{ $t('home.dueToday', { n: dueCount }) }}</p>
+      <ProgressSummary />
     </div>
-    <div v-if="isAssessmentDue" class="card stack">
-      <p class="home__assessment">{{ $t('home.assessmentDue') }}</p>
-      <RouterLink class="button button--block" to="/assessment">{{ $t('home.takeAssessment') }}</RouterLink>
-    </div>
-    <ProgressSummary />
   </div>
 </template>
 
@@ -102,6 +106,19 @@ export default defineComponent({
   border: 2px solid var(--color-primary);
   color: var(--color-primary);
   font-weight: 700;
+}
+
+.home__body {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .home__body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
 }
 
 .home__start {

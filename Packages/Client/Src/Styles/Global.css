@@ -120,6 +120,16 @@ button {
   color: var(--color-primary-text);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .button:not(:disabled):hover {
+    border-color: var(--color-primary);
+  }
+
+  .button--primary:not(:disabled):hover {
+    filter: brightness(1.08);
+  }
+}
+
 .button--block {
   width: 100%;
 }

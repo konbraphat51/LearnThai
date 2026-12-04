@@ -10,7 +10,7 @@
 </template>
 
 <script lang="ts">
-// Root layout: content area plus a bottom tab bar (hidden during sessions).
+// Root layout: content area plus navigation (bottom bar on phones, sidebar on wide screens; hidden during sessions).
 import { defineComponent } from 'vue';
 import TabBar from './Components/Common/TabBar.vue';
 import { getLearnerStore } from './Services/LearnerStore.ts';
@@ -47,6 +47,22 @@ export default defineComponent({
 
 .app--full .app__main {
   padding-bottom: calc(16px + var(--safe-bottom));
+}
+
+@media (min-width: 1024px) {
+  .app {
+    flex-direction: row;
+  }
+
+  .app__main {
+    max-width: 1080px;
+    padding: 32px 40px;
+  }
+
+  .app--full .app__main {
+    max-width: 760px;
+    padding: 32px 24px;
+  }
 }
 
 .app__status {

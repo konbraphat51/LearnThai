@@ -10,9 +10,13 @@
         </li>
       </ul>
     </section>
-    <PerceptionNodeList />
-    <ConfusionMatrixTable />
-    <RuleMasteryList />
+    <div class="progress__grid">
+      <PerceptionNodeList />
+      <div class="stack">
+        <ConfusionMatrixTable />
+        <RuleMasteryList />
+      </div>
+    </div>
   </div>
 </template>
 
@@ -50,6 +54,19 @@ export default defineComponent({
 .progress__subtitle {
   margin: 0;
   font-size: 1rem;
+}
+
+.progress__grid {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .progress__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
 }
 
 .progress__diagnoses {
