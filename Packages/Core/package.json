@@ -1,0 +1,30 @@
+{
+  "name": "@learnthai/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "UI-free learning logic: learner model, tone rule engine, scheduler and item generators.",
+  "type": "module",
+  "main": "./Src/Index.ts",
+  "types": "./Src/Index.ts",
+  "exports": {
+    ".": "./Src/Index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "annotate": "tsx Src/Cli/AnnotatePack.ts"
+  },
+  "dependencies": {
+    "ts-fsrs": "5.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.5",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "5.1.2"
+  }
+}
