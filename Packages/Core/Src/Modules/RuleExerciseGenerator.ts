@@ -25,10 +25,10 @@ export class RuleExerciseGenerator {
   }
 
   /** Readable, rule-regular candidate syllables. */
-  listCandidates(excludeLexemeIds: ReadonlySet<string> = new Set()): { lexeme: Lexeme; syllableIndex: number; derivation: ToneDerivation }[] {
+  listCandidates(excludeLexemeIds: ReadonlySet<string> = new Set(), assumedIntroducedIds: ReadonlySet<string> = new Set()): { lexeme: Lexeme; syllableIndex: number; derivation: ToneDerivation }[] {
     const candidates: { lexeme: Lexeme; syllableIndex: number; derivation: ToneDerivation }[] = [];
     for (const lexeme of this._view.index.pack.lexemes) {
-      if (excludeLexemeIds.has(lexeme.id) || !this._view.checkLexemeReadable(lexeme)) continue;
+      if (excludeLexemeIds.has(lexeme.id) || !this._view.checkLexemeReadable(lexeme, assumedIntroducedIds)) continue;
       lexeme.syllables.forEach((syllable, syllableIndex) => {
         if (syllable.tone !== syllable.ruleTone) return;
         candidates.push({ lexeme, syllableIndex, derivation: deriveStoredSyllable(syllable, this._engine) });

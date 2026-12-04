@@ -147,6 +147,25 @@ export class SessionPlanner {
     return selected.map((card, index) => ({ type: 'card', task: this._cards.buildTask(card, random, day, `review-${index}`) }));
   }
 
+  /** Up to three example words for a rule: readable with this session's new letters if possible, otherwise the most frequent. */
+  private _selectRuleExamples(ruleCaseId: string, newLetterIds: string[]): string[] {
+    const matches = (derivation: { ruleCaseId: string; leaderCaseId: string | null }): boolean => derivation.ruleCaseId === ruleCaseId || derivation.leaderCaseId === ruleCaseId;
+    const readable = [
+      ...new Set(
+        this._rules
+          .listCandidates(new Set(), new Set([...newLetterIds, ruleCaseId]))
+          .filter((candidate) => matches(candidate.derivation))
+          .map((candidate) => candidate.lexeme.id),
+      ),
+    ];
+    if (readable.length > 0) return readable.slice(0, 3);
+    return this._view.index.pack.lexemes
+      .filter((lexeme) => lexeme.ruleIds.includes(ruleCaseId))
+      .sort((a, b) => a.freqRank - b.freqRank)
+      .slice(0, 3)
+      .map((lexeme) => lexeme.id);
+  }
+
   private _buildNewSteps(minutes: number, stage: LearningStage, day: number, random: SeededRandom, reintroduce: string[]): SessionStep[] {
     const steps: SessionStep[] = [];
     let seconds = minutes * 60;
@@ -158,18 +177,14 @@ export class SessionPlanner {
     if (seconds <= 0) return steps;
     if (stage >= 1) {
       const letterCount = Math.min(LETTERS_PER_SESSION, Math.floor(seconds / 2 / secondsPerNewScriptItem));
-      for (const letterId of this._newItems.selectLetters(letterCount)) {
+      const newLetterIds = this._newItems.selectLetters(letterCount);
+      for (const letterId of newLetterIds) {
         steps.push({ type: 'intro-letter', letterId });
         seconds -= secondsPerNewScriptItem;
       }
       const ruleCaseId = seconds >= secondsPerNewScriptItem ? this._newItems.selectRuleCase() : null;
       if (ruleCaseId) {
-        const examples = this._rules
-          .listCandidates()
-          .filter((candidate) => candidate.derivation.ruleCaseId === ruleCaseId || candidate.derivation.leaderCaseId === ruleCaseId)
-          .slice(0, 3)
-          .map((candidate) => candidate.lexeme.id);
-        steps.push({ type: 'intro-rule', ruleCaseId, exampleLexemeIds: examples });
+        steps.push({ type: 'intro-rule', ruleCaseId, exampleLexemeIds: this._selectRuleExamples(ruleCaseId, newLetterIds) });
         seconds -= secondsPerNewScriptItem;
       }
       for (const cardId of this._newItems.listPendingReadCards()) steps.push({ type: 'intro-card', cardId });

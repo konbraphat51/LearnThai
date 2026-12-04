@@ -115,9 +115,9 @@ export class LearnerStateView {
     return this.state.bkt[nodeId]?.pKnown ?? this.config.bkt.pInit;
   }
 
-  /** Whether every letter and rule a lexeme needs has been introduced. */
-  checkLexemeReadable(lexeme: Lexeme): boolean {
-    return lexeme.letterIds.every((id) => id in this.state.introducedLetters) && lexeme.ruleIds.every((id) => id in this.state.introducedRules);
+  /** Whether every letter and rule a lexeme needs has been introduced (or is about to be, via `assumedIds`). */
+  checkLexemeReadable(lexeme: Lexeme, assumedIds: ReadonlySet<string> = new Set()): boolean {
+    return lexeme.letterIds.every((id) => id in this.state.introducedLetters || assumedIds.has(id)) && lexeme.ruleIds.every((id) => id in this.state.introducedRules || assumedIds.has(id));
   }
 
   /** Whether to hide the phonetic transcription of a word (per-word fade, or uniform fade in the control arm). */

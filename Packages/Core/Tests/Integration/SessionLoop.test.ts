@@ -28,7 +28,8 @@ describe('session loop', () => {
     expect(simulator.createView().computeStage(new Date(start.getTime() + 2 * DAY_MS))).toBe(1);
     const steps = simulator.runSession(new Date(start.getTime() + 2 * DAY_MS), answerAlwaysCorrect);
     expect(steps.some((step) => step.type === 'intro-letter')).toBe(true);
-    expect(steps.some((step) => step.type === 'intro-rule')).toBe(true);
+    const ruleIntro = steps.find((step) => step.type === 'intro-rule');
+    expect(ruleIntro?.type === 'intro-rule' && ruleIntro.exampleLexemeIds.length).toBeGreaterThan(0);
     expect(Object.keys(simulator.state.introducedLetters)).toContain('letter:ก');
   });
 
