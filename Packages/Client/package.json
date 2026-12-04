@@ -12,7 +12,7 @@
     "test": "vitest run",
     "typecheck": "vue-tsc --noEmit",
     "lint": "eslint .",
-    "e2e": "node E2e/MobileSmoke.mjs"
+    "e2e": "node E2e/ResponsiveSmoke.mjs"
   },
   "dependencies": {
     "@learnthai/core": "workspace:*",

@@ -1,4 +1,4 @@
-// Mobile smoke test: serves the production build, emulates phones, clicks through sessions and saves screenshots.
+// Responsive smoke test: serves the production build, runs sessions on emulated phones (touch) and a desktop (keyboard only), and saves screenshots.
 import { spawn } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -9,7 +9,12 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SHOTS = join(ROOT, 'E2e', 'Screenshots');
 const PORT = 4179;
 const BASE_URL = `http://localhost:${PORT}/`;
-const DEVICE_NAMES = ['iPhone 13', 'Pixel 7'];
+/** Targets: phones answer by tapping, the desktop answers with keyboard shortcuts. */
+const TARGETS = [
+  { name: 'iPhone 13', options: devices['iPhone 13'], useKeyboard: false },
+  { name: 'Pixel 7', options: devices['Pixel 7'], useKeyboard: false },
+  { name: 'Desktop 1366', options: { viewport: { width: 1366, height: 768 }, deviceScaleFactor: 1 }, useKeyboard: true },
+];
 const SESSIONS_PER_DEVICE = Number(process.env.SMOKE_SESSIONS ?? 3);
 
 /** Starts `vite preview` and resolves once it serves. */
@@ -49,13 +54,24 @@ async function actOnStep(page) {
   throw new Error(`no action on step: ${(await page.locator('.shell').innerText()).slice(0, 200)}`);
 }
 
+/** Answers the visible step with keyboard shortcuts; returns null when no key had any effect. */
+async function actWithKeyboard(page) {
+  if (await page.locator('.shell__summary').isVisible()) return false;
+  const before = await page.locator('.shell').innerText();
+  const key = (await page.locator('.option:enabled').count()) ? '1' : (await page.locator('.step__ratings button').count()) ? '3' : 'Enter';
+  await page.keyboard.press(key);
+  await page.waitForTimeout(30);
+  return before === (await page.locator('.shell').innerText()) ? null : true;
+}
+
 /** Runs one session from the home screen; returns the step types seen. */
-async function runSession(page, prefix, problems) {
+async function runSession(page, prefix, problems, useKeyboard) {
   await page.goto(`${BASE_URL}#/`);
   await page.locator('.home__start').click();
   await page.locator('.gate__button').click();
   await page.locator('.shell').waitFor();
   const seen = new Set();
+  const clickFallbacks = new Set();
   for (let index = 0; index < 400; index += 1) {
     const stepClass = await page
       .locator('.shell [data-step-type]')
@@ -67,10 +83,16 @@ async function runSession(page, prefix, problems) {
       await checkNoHorizontalScroll(page, `${prefix} ${stepClass}`, problems);
       await page.screenshot({ path: join(SHOTS, `${prefix}-${stepClass}.png`) });
     }
-    if (!(await actOnStep(page))) break;
+    let acted = useKeyboard ? await actWithKeyboard(page) : null;
+    if (acted === null) {
+      if (useKeyboard) clickFallbacks.add(stepClass);
+      acted = await actOnStep(page);
+    }
+    if (!acted) break;
     await page.waitForTimeout(30);
   }
   await page.screenshot({ path: join(SHOTS, `${prefix}-summary.png`) });
+  if (clickFallbacks.size > 0) console.log(`  ${prefix}: keyboard had no effect on ${[...clickFallbacks].join(', ')} (clicked instead)`);
   return seen;
 }
 
@@ -79,8 +101,8 @@ const server = await startPreview();
 const browser = await chromium.launch();
 const problems = [];
 try {
-  for (const name of DEVICE_NAMES) {
-    const context = await browser.newContext({ ...devices[name], locale: 'en-US' });
+  for (const { name, options, useKeyboard } of TARGETS) {
+    const context = await browser.newContext({ ...options, locale: 'en-US' });
     const page = await context.newPage();
     page.on('pageerror', (error) => problems.push(`${name} pageerror: ${error.message}`));
     page.on('console', (message) => {
@@ -92,7 +114,7 @@ try {
     await page.locator('.home__start').waitFor();
     await page.screenshot({ path: join(SHOTS, `${slug}-home.png`) });
     for (let session = 1; session <= SESSIONS_PER_DEVICE; session += 1) {
-      const seen = await runSession(page, `${slug}-s${session}`, problems);
+      const seen = await runSession(page, `${slug}-s${session}`, problems, useKeyboard);
       console.log(`${name} session ${session}: ${[...seen].join(', ')}`);
     }
     for (const route of ['progress', 'settings']) {
