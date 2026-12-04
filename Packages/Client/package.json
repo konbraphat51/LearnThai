@@ -1,0 +1,43 @@
+{
+  "name": "@learnthai/client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LearnThai PWA client (Vue 3). Works offline in desktop and mobile browsers.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:phone": "vite --host --mode phone",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit",
+    "lint": "eslint .",
+    "e2e": "node E2e/MobileSmoke.mjs"
+  },
+  "dependencies": {
+    "@learnthai/core": "workspace:*",
+    "dexie": "^4.4.7",
+    "vue": "~3.5.47",
+    "vue-i18n": "^11.4.25",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.7",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-vue": "^10.13.0",
+    "fake-indexeddb": "^6.2.8",
+    "happy-dom": "^21.0.4",
+    "playwright": "1.63.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.1",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "5.1.2",
+    "vue-tsc": "^3.3.14",
+    "workbox-window": "^7.4.1"
+  }
+}
