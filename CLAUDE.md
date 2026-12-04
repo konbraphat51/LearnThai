@@ -153,3 +153,9 @@ export default {
 - TypeScript pinned to 5.9 (vue-tsc compatibility); do not upgrade to TS 7 without checking vue-tsc.
 - File/dir names are UpperCamelCase (`Index.ts`, `Main.ts`); tool-mandated config file names (`package.json`, `vite.config.ts`, `pyproject.toml`) are exceptions.
 - Assessment events (`isAssessment: true`) must never update the learner model.
+- pytest requires `test_*.py` file names (`Pipeline/Tests/test_Pipeline.py`); this is an accepted exception to UpperCamelCase.
+- Client reactivity: `LearnerStore` and `SessionRunner` are `markRaw`; only `store.ui` and `runner.progress` are reactive. Read `store.ui.revision` inside computed properties that query `store.createView()`. Never put core objects into `data()` deeply (use `shallowRef`), otherwise reactive proxies leak into events and IndexedDB throws `DataCloneError` (`recordEvent` also JSON-clones as a safeguard).
+- Client E2E: `pnpm build && pnpm e2e` (Playwright pinned to 1.63.0 to match the preinstalled browser in cloud sessions). Screenshots go to `Packages/Client/E2e/Screenshots/` (git-ignored). Step components expose `data-step-type` on `StepHost` for tests.
+- ESLint `no-undef` is off for the client (TypeScript checks DOM globals).
+- Content packs are immutable once published: bump `Content/Seeds/PackMeta.json` version and run `uv run learnthai build` in `Pipeline/`; the build calls the Core annotator via `pnpm --dir Packages/Core run annotate`.
+- Docs: `Docs/DesignSpec.ja.md` is the authoritative original; `Docs/Architecture*.md` lists v0.1 deviations from the design — keep it in sync when behaviour changes.
