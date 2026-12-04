@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "productionPromptIds": ["lex-maa-R", "lex-maa-H", "lex-khaao-F", "lex-klai-F", "lex-klai-M", "lex-suea-F"],
+  "experiments": [
+    { "id": "exp-talker-count", "unit": "contrast", "arms": ["progressive", "high"], "isActive": true },
+    { "id": "exp-phonetic-fade", "unit": "lexeme", "arms": ["per-word", "uniform"], "isActive": true },
+    { "id": "exp-boundary-fade", "unit": "series", "arms": ["fade", "always"], "isActive": true },
+    { "id": "exp-production", "unit": "lexeme", "arms": ["perception-only", "perception+production"], "isActive": true },
+    { "id": "exp-script-order", "unit": "learner", "arms": ["frequency", "traditional"], "isActive": false }
+  ]
+}

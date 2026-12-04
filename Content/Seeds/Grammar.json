@@ -1,0 +1,12 @@
+{
+  "grammarPoints": [
+    { "id": "classifier", "nameJa": "類別詞", "nameEn": "Classifiers", "prerequisiteIds": [], "explanationJa": "数を言うときは「名詞＋数＋類別詞」の順。動物や服には ตัว を使う。", "explanationEn": "Counting uses noun + number + classifier. Animals and clothes take ตัว." },
+    { "id": "negation", "nameJa": "否定", "nameEn": "Negation", "prerequisiteIds": [], "explanationJa": "動詞・形容詞の前に ไม่ を置く。", "explanationEn": "Put ไม่ before the verb or adjective." },
+    { "id": "yes-no-question", "nameJa": "はい・いいえ疑問文", "nameEn": "Yes/no questions", "prerequisiteIds": ["negation"], "explanationJa": "文末に ไหม を置く。ไม่・ใหม่ と声調が違う点に注意。", "explanationEn": "Put ไหม at the end. Mind the tone difference from ไม่ and ใหม่." }
+  ],
+  "chunkItems": [
+    { "id": "chunk-classifier-dog", "lexemeId": "lex-tua", "grammarId": "classifier", "sentence": "หมาสอง＿", "translationJa": "犬2匹", "translationEn": "two dogs", "choices": ["ตัว", "คน", "ใบ"], "answerIndex": 0 },
+    { "id": "chunk-negation-fish", "lexemeId": "lex-mai-F", "grammarId": "negation", "sentence": "ปลา＿แพง", "translationJa": "魚は高くない", "translationEn": "The fish is not expensive.", "choices": ["ไม่", "ไหม", "ใหม่"], "answerIndex": 0 },
+    { "id": "chunk-question-eat", "lexemeId": "lex-mai-R", "grammarId": "yes-no-question", "sentence": "คุณกินข้าว＿", "translationJa": "ご飯を食べますか", "translationEn": "Will you eat?", "choices": ["ไม่", "ไหม", "ใหม่"], "answerIndex": 1 }
+  ]
+}

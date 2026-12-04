@@ -1,0 +1,51 @@
+[project]
+name = "learnthai-pipeline"
+version = "0.1.0"
+description = "Offline content-production pipeline for LearnThai: builds versioned content packs from curated seeds."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pythainlp>=5.4.0",
+    "python-dotenv>=1.2",
+]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2.2", "statsmodels>=0.14"]
+
+[project.scripts]
+learnthai = "LearnThaiPipeline.Cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.13", "black>=25.1", "ruff>=0.9", "pytest>=8.3", "pandas-stubs>=2.2"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "Src"
+module-name = "LearnThaiPipeline"
+
+[tool.black]
+line-length = 65535
+
+[tool.ruff]
+line-length = 65535
+src = ["Src", "Tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["N999", "RUF001", "RUF003"]
+
+[tool.mypy]
+strict = true
+mypy_path = "Src"
+packages = ["LearnThaiPipeline"]
+
+[[tool.mypy.overrides]]
+module = ["pythainlp.*", "statsmodels.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["Tests"]
+pythonpath = ["Src"]

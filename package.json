@@ -9,12 +9,14 @@
   },
   "scripts": {
     "dev": "pnpm --filter @learnthai/client dev",
+    "dev:phone": "pnpm --filter @learnthai/client dev:phone",
     "build": "pnpm -r build",
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "lint": "pnpm -r lint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "e2e": "pnpm --filter @learnthai/client e2e"
   },
   "devDependencies": {
     "prettier": "3.6.2"

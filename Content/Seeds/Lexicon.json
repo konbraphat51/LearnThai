@@ -1,0 +1,2851 @@
+[
+  {
+    "id": "lex-mai-F",
+    "thai": "ไม่",
+    "syllables": [
+      {
+        "thai": "ไม่",
+        "ipa": "mâj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜ない（否定）",
+        "en": "not"
+      }
+    ],
+    "freqRank": 1,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-kor-F",
+    "thai": "ก็",
+    "syllables": [
+      {
+        "thai": "ก็",
+        "ipa": "kɔ̂"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜も・それで",
+        "en": "also; then"
+      }
+    ],
+    "freqRank": 2,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isException": true
+  },
+  {
+    "id": "lex-mii",
+    "thai": "มี",
+    "syllables": [
+      {
+        "thai": "มี",
+        "ipa": "mii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ある・持っている",
+        "en": "have; there is"
+      }
+    ],
+    "freqRank": 3,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-pen",
+    "thai": "เป็น",
+    "syllables": [
+      {
+        "thai": "เป็น",
+        "ipa": "pen"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜である",
+        "en": "to be"
+      }
+    ],
+    "freqRank": 4,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-pai",
+    "thai": "ไป",
+    "syllables": [
+      {
+        "thai": "ไป",
+        "ipa": "paj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "行く",
+        "en": "go"
+      }
+    ],
+    "freqRank": 5,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-maa-M",
+    "thai": "มา",
+    "syllables": [
+      {
+        "thai": "มา",
+        "ipa": "maa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "来る",
+        "en": "come"
+      }
+    ],
+    "freqRank": 6,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-daai",
+    "thai": "ได้",
+    "syllables": [
+      {
+        "thai": "ได้",
+        "ipa": "dâaj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "できる・得る",
+        "en": "can; get"
+      }
+    ],
+    "freqRank": 7,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-thii-F",
+    "thai": "ที่",
+    "syllables": [
+      {
+        "thai": "ที่",
+        "ipa": "tʰîi"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜で（場所）・〜するところの",
+        "en": "at; that (relative)"
+      }
+    ],
+    "freqRank": 8,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-ja",
+    "thai": "จะ",
+    "syllables": [
+      {
+        "thai": "จะ",
+        "ipa": "cà"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜するつもり（未来）",
+        "en": "will"
+      }
+    ],
+    "freqRank": 9,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khon",
+    "thai": "คน",
+    "syllables": [
+      {
+        "thai": "คน",
+        "ipa": "kʰon"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "人（人の類別詞）",
+        "en": "person; classifier for people"
+      }
+    ],
+    "freqRank": 10,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-hai",
+    "thai": "ให้",
+    "syllables": [
+      {
+        "thai": "ให้",
+        "ipa": "hâj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "あげる・〜させる",
+        "en": "give; let"
+      }
+    ],
+    "freqRank": 11,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-nai",
+    "thai": "ใน",
+    "syllables": [
+      {
+        "thai": "ใน",
+        "ipa": "naj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜の中",
+        "en": "in"
+      }
+    ],
+    "freqRank": 12,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-kap",
+    "thai": "กับ",
+    "syllables": [
+      {
+        "thai": "กับ",
+        "ipa": "kàp"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜と",
+        "en": "with; and"
+      }
+    ],
+    "freqRank": 13,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khrap",
+    "thai": "ครับ",
+    "syllables": [
+      {
+        "thai": "ครับ",
+        "ipa": "kʰráp"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "（男性話者の丁寧語尾）",
+        "en": "polite particle (male speaker)"
+      }
+    ],
+    "freqRank": 14,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-dii",
+    "thai": "ดี",
+    "syllables": [
+      {
+        "thai": "ดี",
+        "ipa": "dii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "良い",
+        "en": "good"
+      }
+    ],
+    "freqRank": 15,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-kha-F",
+    "thai": "ค่ะ",
+    "syllables": [
+      {
+        "thai": "ค่ะ",
+        "ipa": "kʰâ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "（女性話者の丁寧語尾・平叙）",
+        "en": "polite particle (female speaker, statement)"
+      }
+    ],
+    "freqRank": 16,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-kha-H",
+    "thai": "คะ",
+    "syllables": [
+      {
+        "thai": "คะ",
+        "ipa": "kʰá"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "（女性話者の丁寧語尾・疑問）",
+        "en": "polite particle (female speaker, question)"
+      }
+    ],
+    "freqRank": 17,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-mai-R",
+    "thai": "ไหม",
+    "syllables": [
+      {
+        "thai": "ไหม",
+        "ipa": "mǎj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜か？（疑問）",
+        "en": "question particle"
+      }
+    ],
+    "freqRank": 18,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-arai",
+    "thai": "อะไร",
+    "syllables": [
+      {
+        "thai": "อะ",
+        "ipa": "ʔà"
+      },
+      {
+        "thai": "ไร",
+        "ipa": "raj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "何",
+        "en": "what"
+      }
+    ],
+    "freqRank": 19,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-kin",
+    "thai": "กิน",
+    "syllables": [
+      {
+        "thai": "กิน",
+        "ipa": "kin"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "食べる",
+        "en": "eat"
+      }
+    ],
+    "freqRank": 20,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-phom",
+    "thai": "ผม",
+    "syllables": [
+      {
+        "thai": "ผม",
+        "ipa": "pʰǒm"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "私（男性）・髪",
+        "en": "I (male speaker); hair"
+      }
+    ],
+    "freqRank": 21,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-baan",
+    "thai": "บ้าน",
+    "syllables": [
+      {
+        "thai": "บ้าน",
+        "ipa": "bâan"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "家",
+        "en": "house; home"
+      }
+    ],
+    "freqRank": 22,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-chan",
+    "thai": "ฉัน",
+    "syllables": [
+      {
+        "thai": "ฉัน",
+        "ipa": "cʰán"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "私",
+        "en": "I"
+      }
+    ],
+    "freqRank": 23,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isException": true
+  },
+  {
+    "id": "lex-khun",
+    "thai": "คุณ",
+    "syllables": [
+      {
+        "thai": "คุณ",
+        "ipa": "kʰun"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "あなた",
+        "en": "you"
+      }
+    ],
+    "freqRank": 24,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-naam",
+    "thai": "น้ำ",
+    "syllables": [
+      {
+        "thai": "น้ำ",
+        "ipa": "náam"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "水",
+        "en": "water"
+      }
+    ],
+    "freqRank": 25,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khao-R",
+    "thai": "เขา",
+    "syllables": [
+      {
+        "thai": "เขา",
+        "ipa": "kʰǎw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "彼・彼女",
+        "en": "he; she"
+      }
+    ],
+    "freqRank": 26,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-maak",
+    "thai": "มาก",
+    "syllables": [
+      {
+        "thai": "มาก",
+        "ipa": "mâak"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "とても・多い",
+        "en": "very; much"
+      }
+    ],
+    "freqRank": 28,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khaao-F",
+    "thai": "ข้าว",
+    "syllables": [
+      {
+        "thai": "ข้าว",
+        "ipa": "kʰâaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ご飯・米",
+        "en": "rice; meal"
+      }
+    ],
+    "freqRank": 30,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-chai",
+    "thai": "ใช่",
+    "syllables": [
+      {
+        "thai": "ใช่",
+        "ipa": "cʰâj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "そうです",
+        "en": "yes; that's right"
+      }
+    ],
+    "freqRank": 35,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-mai-L",
+    "thai": "ใหม่",
+    "syllables": [
+      {
+        "thai": "ใหม่",
+        "ipa": "màj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "新しい",
+        "en": "new"
+      }
+    ],
+    "freqRank": 40,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-nai-R",
+    "thai": "ไหน",
+    "syllables": [
+      {
+        "thai": "ไหน",
+        "ipa": "nǎj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "どこ・どれ",
+        "en": "where; which"
+      }
+    ],
+    "freqRank": 45,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-tua",
+    "thai": "ตัว",
+    "syllables": [
+      {
+        "thai": "ตัว",
+        "ipa": "tua"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "体（動物・服の類別詞）",
+        "en": "body; classifier for animals and clothes"
+      }
+    ],
+    "freqRank": 50,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khao-F",
+    "thai": "เข้า",
+    "syllables": [
+      {
+        "thai": "เข้า",
+        "ipa": "kʰâw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "入る",
+        "en": "enter"
+      }
+    ],
+    "freqRank": 60,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-mae",
+    "thai": "แม่",
+    "syllables": [
+      {
+        "thai": "แม่",
+        "ipa": "mɛ̂ɛ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "母",
+        "en": "mother"
+      }
+    ],
+    "freqRank": 65,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-song",
+    "thai": "สอง",
+    "syllables": [
+      {
+        "thai": "สอง",
+        "ipa": "sɔ̌ɔŋ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "2",
+        "en": "two"
+      }
+    ],
+    "freqRank": 70,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-sawatdii",
+    "thai": "สวัสดี",
+    "syllables": [
+      {
+        "thai": "ส",
+        "ipa": "sà"
+      },
+      {
+        "thai": "วัส",
+        "ipa": "wàt",
+        "leader": "ส"
+      },
+      {
+        "thai": "ดี",
+        "ipa": "dii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "こんにちは",
+        "en": "hello"
+      }
+    ],
+    "freqRank": 75,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-wanníi",
+    "thai": "วันนี้",
+    "syllables": [
+      {
+        "thai": "วัน",
+        "ipa": "wan"
+      },
+      {
+        "thai": "นี้",
+        "ipa": "níi"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "今日",
+        "en": "today"
+      }
+    ],
+    "freqRank": 80,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khopkhun",
+    "thai": "ขอบคุณ",
+    "syllables": [
+      {
+        "thai": "ขอบ",
+        "ipa": "kʰɔ̀ɔp"
+      },
+      {
+        "thai": "คุณ",
+        "ipa": "kʰun"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ありがとう",
+        "en": "thank you"
+      }
+    ],
+    "freqRank": 85,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-chuue",
+    "thai": "ชื่อ",
+    "syllables": [
+      {
+        "thai": "ชื่อ",
+        "ipa": "cʰɯ̂ɯ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "名前・〜という名前だ",
+        "en": "name; to be named"
+      }
+    ],
+    "freqRank": 90,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-thii-M",
+    "thai": "ที",
+    "syllables": [
+      {
+        "thai": "ที",
+        "ipa": "tʰii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "回・度",
+        "en": "time (occasion)"
+      }
+    ],
+    "freqRank": 95,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-naa-F",
+    "thai": "หน้า",
+    "syllables": [
+      {
+        "thai": "หน้า",
+        "ipa": "nâa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "顔・前",
+        "en": "face; front"
+      }
+    ],
+    "freqRank": 100,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-sii",
+    "thai": "สี",
+    "syllables": [
+      {
+        "thai": "สี",
+        "ipa": "sǐi"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "色",
+        "en": "color"
+      }
+    ],
+    "freqRank": 110,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-thaorai",
+    "thai": "เท่าไหร่",
+    "syllables": [
+      {
+        "thai": "เท่า",
+        "ipa": "tʰâw"
+      },
+      {
+        "thai": "ไหร่",
+        "ipa": "ràj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "いくら・どれくらい",
+        "en": "how much"
+      }
+    ],
+    "freqRank": 120,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-bai",
+    "thai": "ใบ",
+    "syllables": [
+      {
+        "thai": "ใบ",
+        "ipa": "baj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "葉（平たい物の類別詞）",
+        "en": "leaf; classifier for flat things"
+      }
+    ],
+    "freqRank": 140,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-suue-H",
+    "thai": "ซื้อ",
+    "syllables": [
+      {
+        "thai": "ซื้อ",
+        "ipa": "sɯ́ɯ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "買う",
+        "en": "buy"
+      }
+    ],
+    "freqRank": 150,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-rak",
+    "thai": "รัก",
+    "syllables": [
+      {
+        "thai": "รัก",
+        "ipa": "rák"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "愛する",
+        "en": "love"
+      }
+    ],
+    "freqRank": 160,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khaai",
+    "thai": "ขาย",
+    "syllables": [
+      {
+        "thai": "ขาย",
+        "ipa": "kʰǎaj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "売る",
+        "en": "sell"
+      }
+    ],
+    "freqRank": 200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-plaa",
+    "thai": "ปลา",
+    "syllables": [
+      {
+        "thai": "ปลา",
+        "ipa": "plaa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "魚",
+        "en": "fish"
+      }
+    ],
+    "freqRank": 250,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-khaao-L",
+    "thai": "ข่าว",
+    "syllables": [
+      {
+        "thai": "ข่าว",
+        "ipa": "kʰàaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ニュース",
+        "en": "news"
+      }
+    ],
+    "freqRank": 280,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-maa-R",
+    "thai": "หมา",
+    "syllables": [
+      {
+        "thai": "หมา",
+        "ipa": "mǎa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "犬",
+        "en": "dog"
+      }
+    ],
+    "freqRank": 300,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-khaa-F",
+    "thai": "ค่า",
+    "syllables": [
+      {
+        "thai": "ค่า",
+        "ipa": "kʰâa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "値段・料金",
+        "en": "value; fee"
+      }
+    ],
+    "freqRank": 320,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khaao-R",
+    "thai": "ขาว",
+    "syllables": [
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白い",
+        "en": "white"
+      }
+    ],
+    "freqRank": 330,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-ron",
+    "thai": "ร้อน",
+    "syllables": [
+      {
+        "thai": "ร้อน",
+        "ipa": "rɔ́ɔn"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "暑い・熱い",
+        "en": "hot"
+      }
+    ],
+    "freqRank": 350,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-suai",
+    "thai": "สวย",
+    "syllables": [
+      {
+        "thai": "สวย",
+        "ipa": "sǔaj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "美しい",
+        "en": "beautiful"
+      }
+    ],
+    "freqRank": 360,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-suea-F",
+    "thai": "เสื้อ",
+    "syllables": [
+      {
+        "thai": "เสื้อ",
+        "ipa": "sɯ̂a"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "服・シャツ",
+        "en": "shirt; clothes"
+      }
+    ],
+    "freqRank": 380,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-kai",
+    "thai": "ไก่",
+    "syllables": [
+      {
+        "thai": "ไก่",
+        "ipa": "kàj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "鶏",
+        "en": "chicken"
+      }
+    ],
+    "freqRank": 400,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-klai-F",
+    "thai": "ใกล้",
+    "syllables": [
+      {
+        "thai": "ใกล้",
+        "ipa": "klâj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "近い",
+        "en": "near"
+      }
+    ],
+    "freqRank": 420,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-klai-M",
+    "thai": "ไกล",
+    "syllables": [
+      {
+        "thai": "ไกล",
+        "ipa": "klaj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "遠い",
+        "en": "far"
+      }
+    ],
+    "freqRank": 450,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-phaeng",
+    "thai": "แพง",
+    "syllables": [
+      {
+        "thai": "แพง",
+        "ipa": "pʰɛɛŋ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "（値段が）高い",
+        "en": "expensive"
+      }
+    ],
+    "freqRank": 480,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-naao",
+    "thai": "หนาว",
+    "syllables": [
+      {
+        "thai": "หนาว",
+        "ipa": "nǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "寒い",
+        "en": "cold (weather)"
+      }
+    ],
+    "freqRank": 500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-talaat",
+    "thai": "ตลาด",
+    "syllables": [
+      {
+        "thai": "ต",
+        "ipa": "tà"
+      },
+      {
+        "thai": "ลาด",
+        "ipa": "làat",
+        "leader": "ต"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "市場",
+        "en": "market"
+      }
+    ],
+    "freqRank": 520,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-sanuk",
+    "thai": "สนุก",
+    "syllables": [
+      {
+        "thai": "ส",
+        "ipa": "sà"
+      },
+      {
+        "thai": "นุก",
+        "ipa": "nùk",
+        "leader": "ส"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "楽しい",
+        "en": "fun"
+      }
+    ],
+    "freqRank": 550,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-khai",
+    "thai": "ไข่",
+    "syllables": [
+      {
+        "thai": "ไข่",
+        "ipa": "kʰàj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "卵",
+        "en": "egg"
+      }
+    ],
+    "freqRank": 600,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-paa-F",
+    "thai": "ป้า",
+    "syllables": [
+      {
+        "thai": "ป้า",
+        "ipa": "pâa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "おば（親の姉）",
+        "en": "aunt (parent's elder sister)"
+      }
+    ],
+    "freqRank": 650,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-paa-L",
+    "thai": "ป่า",
+    "syllables": [
+      {
+        "thai": "ป่า",
+        "ipa": "pàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "森",
+        "en": "forest"
+      }
+    ],
+    "freqRank": 700,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-muu",
+    "thai": "หมู",
+    "syllables": [
+      {
+        "thai": "หมู",
+        "ipa": "mǔu"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "豚",
+        "en": "pig"
+      }
+    ],
+    "freqRank": 720,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-khaa-R",
+    "thai": "ขา",
+    "syllables": [
+      {
+        "thai": "ขา",
+        "ipa": "kʰǎa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "脚",
+        "en": "leg"
+      }
+    ],
+    "freqRank": 800,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-maa-H",
+    "thai": "ม้า",
+    "syllables": [
+      {
+        "thai": "ม้า",
+        "ipa": "máa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "馬",
+        "en": "horse"
+      }
+    ],
+    "freqRank": 900,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-tii",
+    "thai": "ตี",
+    "syllables": [
+      {
+        "thai": "ตี",
+        "ipa": "tii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "叩く",
+        "en": "hit"
+      }
+    ],
+    "freqRank": 1100,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-naa-M",
+    "thai": "นา",
+    "syllables": [
+      {
+        "thai": "นา",
+        "ipa": "naa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "田んぼ",
+        "en": "rice field"
+      }
+    ],
+    "freqRank": 1200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-fan",
+    "thai": "ฝัน",
+    "syllables": [
+      {
+        "thai": "ฝัน",
+        "ipa": "fǎn"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "夢・夢を見る",
+        "en": "dream"
+      }
+    ],
+    "freqRank": 1300,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-suea-R",
+    "thai": "เสือ",
+    "syllables": [
+      {
+        "thai": "เสือ",
+        "ipa": "sɯ̌a"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "虎",
+        "en": "tiger"
+      }
+    ],
+    "freqRank": 1500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ตัว"
+  },
+  {
+    "id": "lex-naa-R",
+    "thai": "หนา",
+    "syllables": [
+      {
+        "thai": "หนา",
+        "ipa": "nǎa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "厚い",
+        "en": "thick"
+      }
+    ],
+    "freqRank": 1800,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-chaam",
+    "thai": "ชาม",
+    "syllables": [
+      {
+        "thai": "ชาม",
+        "ipa": "cʰaam"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "椀・ボウル",
+        "en": "bowl"
+      }
+    ],
+    "freqRank": 2200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "classifier": "ใบ"
+  },
+  {
+    "id": "lex-naa-H",
+    "thai": "น้า",
+    "syllables": [
+      {
+        "thai": "น้า",
+        "ipa": "náa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "叔母・叔父（母の弟妹）",
+        "en": "mother's younger sibling"
+      }
+    ],
+    "freqRank": 2500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-namplaa",
+    "thai": "น้ำปลา",
+    "syllables": [
+      {
+        "thai": "น้ำ",
+        "ipa": "náam"
+      },
+      {
+        "thai": "ปลา",
+        "ipa": "plaa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ナンプラー",
+        "en": "fish sauce"
+      }
+    ],
+    "freqRank": 2600,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    }
+  },
+  {
+    "id": "lex-paa-M",
+    "thai": "ปา",
+    "syllables": [
+      {
+        "thai": "ปา",
+        "ipa": "paa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "投げる",
+        "en": "throw"
+      }
+    ],
+    "freqRank": 3000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-paa-H",
+    "thai": "ป๊า",
+    "syllables": [
+      {
+        "thai": "ป๊า",
+        "ipa": "páa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "パパ（口語）",
+        "en": "dad (colloquial)"
+      }
+    ],
+    "freqRank": 5000,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-paa-R",
+    "thai": "ป๋า",
+    "syllables": [
+      {
+        "thai": "ป๋า",
+        "ipa": "pǎa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "パパ・旦那（俗語）",
+        "en": "dad; patron (slang)"
+      }
+    ],
+    "freqRank": 8000,
+    "freqSource": "seed-estimate",
+    "register": "spoken",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khaa-M",
+    "thai": "คา",
+    "syllables": [
+      {
+        "thai": "คา",
+        "ipa": "kʰaa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "引っかかった",
+        "en": "stuck"
+      }
+    ],
+    "freqRank": 4000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khaa-L",
+    "thai": "ข่า",
+    "syllables": [
+      {
+        "thai": "ข่า",
+        "ipa": "kʰàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ガランガル",
+        "en": "galangal"
+      }
+    ],
+    "freqRank": 4500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khaa-H",
+    "thai": "ค้า",
+    "syllables": [
+      {
+        "thai": "ค้า",
+        "ipa": "kʰáa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "商う",
+        "en": "trade"
+      }
+    ],
+    "freqRank": 2000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-phai",
+    "thai": "ภัย",
+    "syllables": [
+      {
+        "thai": "ภัย",
+        "ipa": "pʰaj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "危険・災害",
+        "en": "danger; disaster"
+      }
+    ],
+    "freqRank": 1600,
+    "freqSource": "seed-estimate",
+    "register": "written",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kaa",
+    "thai": "กา",
+    "syllables": [
+      {
+        "thai": "กา",
+        "ipa": "kaa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "カラス・やかん",
+        "en": "crow; kettle"
+      }
+    ],
+    "freqRank": 3500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-caam",
+    "thai": "จาม",
+    "syllables": [
+      {
+        "thai": "จาม",
+        "ipa": "caam"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "くしゃみをする",
+        "en": "sneeze"
+      }
+    ],
+    "freqRank": 6000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-faan",
+    "thai": "ฝาน",
+    "syllables": [
+      {
+        "thai": "ฝาน",
+        "ipa": "fǎan"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "薄く切る",
+        "en": "slice thinly"
+      }
+    ],
+    "freqRank": 7000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-lap",
+    "thai": "ลับ",
+    "syllables": [
+      {
+        "thai": "ลับ",
+        "ipa": "láp"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "秘密の",
+        "en": "secret"
+      }
+    ],
+    "freqRank": 2100,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-lat",
+    "thai": "ลัด",
+    "syllables": [
+      {
+        "thai": "ลัด",
+        "ipa": "lát"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "近道する",
+        "en": "take a shortcut"
+      }
+    ],
+    "freqRank": 5500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-lak",
+    "thai": "ลัก",
+    "syllables": [
+      {
+        "thai": "ลัก",
+        "ipa": "lák"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "盗む",
+        "en": "steal"
+      }
+    ],
+    "freqRank": 6500,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-maakhaao",
+    "thai": "หมาขาว",
+    "syllables": [
+      {
+        "thai": "หมา",
+        "ipa": "mǎa"
+      },
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白い犬",
+        "en": "white dog"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-maakhaao-H",
+    "thai": "ม้าขาว",
+    "syllables": [
+      {
+        "thai": "ม้า",
+        "ipa": "máa"
+      },
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白い馬",
+        "en": "white horse"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-siikhaao-R",
+    "thai": "สีขาว",
+    "syllables": [
+      {
+        "thai": "สี",
+        "ipa": "sǐi"
+      },
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白色",
+        "en": "white (color)"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-siikhaao-F",
+    "thai": "สีข้าว",
+    "syllables": [
+      {
+        "thai": "สี",
+        "ipa": "sǐi"
+      },
+      {
+        "thai": "ข้าว",
+        "ipa": "kʰâaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "米色・ベージュ",
+        "en": "rice color; beige"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-sueakhaao-F",
+    "thai": "เสื้อขาว",
+    "syllables": [
+      {
+        "thai": "เสื้อ",
+        "ipa": "sɯ̂a"
+      },
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白いシャツ",
+        "en": "white shirt"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-sueakhaao-R",
+    "thai": "เสือขาว",
+    "syllables": [
+      {
+        "thai": "เสือ",
+        "ipa": "sɯ̌a"
+      },
+      {
+        "thai": "ขาว",
+        "ipa": "kʰǎaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "白い虎",
+        "en": "white tiger"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-nampaa",
+    "thai": "น้ำป่า",
+    "syllables": [
+      {
+        "thai": "น้ำ",
+        "ipa": "náam"
+      },
+      {
+        "thai": "ป่า",
+        "ipa": "pàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "鉄砲水・山の水",
+        "en": "flash flood; forest water"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-pha",
+    "thai": "ผ่า",
+    "syllables": [
+      {
+        "thai": "ผ่า",
+        "ipa": "pʰàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "割る・切り開く",
+        "en": "split; cut open"
+      }
+    ],
+    "freqRank": 5200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-baa",
+    "thai": "บ่า",
+    "syllables": [
+      {
+        "thai": "บ่า",
+        "ipa": "bàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "肩",
+        "en": "shoulder"
+      }
+    ],
+    "freqRank": 3800,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-tak",
+    "thai": "ตัก",
+    "syllables": [
+      {
+        "thai": "ตัก",
+        "ipa": "tàk"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "すくう",
+        "en": "scoop"
+      }
+    ],
+    "freqRank": 3300,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-thak",
+    "thai": "ถัก",
+    "syllables": [
+      {
+        "thai": "ถัก",
+        "ipa": "tʰàk"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "編む",
+        "en": "knit"
+      }
+    ],
+    "freqRank": 6100,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-dak",
+    "thai": "ดัก",
+    "syllables": [
+      {
+        "thai": "ดัก",
+        "ipa": "dàk"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "罠を仕掛ける",
+        "en": "trap; intercept"
+      }
+    ],
+    "freqRank": 6200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kat",
+    "thai": "กัด",
+    "syllables": [
+      {
+        "thai": "กัด",
+        "ipa": "kàt"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "噛む",
+        "en": "bite"
+      }
+    ],
+    "freqRank": 4300,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khat",
+    "thai": "ขัด",
+    "syllables": [
+      {
+        "thai": "ขัด",
+        "ipa": "kʰàt"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "磨く・こする",
+        "en": "scrub; polish"
+      }
+    ],
+    "freqRank": 4700,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kak",
+    "thai": "กัก",
+    "syllables": [
+      {
+        "thai": "กัก",
+        "ipa": "kàk"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "閉じ込める",
+        "en": "detain; confine"
+      }
+    ],
+    "freqRank": 9000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-con",
+    "thai": "จน",
+    "syllables": [
+      {
+        "thai": "จน",
+        "ipa": "con"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "貧しい",
+        "en": "poor"
+      }
+    ],
+    "freqRank": 2600,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-chon",
+    "thai": "ชน",
+    "syllables": [
+      {
+        "thai": "ชน",
+        "ipa": "cʰon"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "ぶつかる",
+        "en": "collide"
+      }
+    ],
+    "freqRank": 2700,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-taak",
+    "thai": "ตาก",
+    "syllables": [
+      {
+        "thai": "ตาก",
+        "ipa": "tàak"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "干す",
+        "en": "dry in the sun"
+      }
+    ],
+    "freqRank": 4200,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kao-M",
+    "thai": "เกา",
+    "syllables": [
+      {
+        "thai": "เกา",
+        "ipa": "kaw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "掻く",
+        "en": "scratch"
+      }
+    ],
+    "freqRank": 4100,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kao-L",
+    "thai": "เก่า",
+    "syllables": [
+      {
+        "thai": "เก่า",
+        "ipa": "kàw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "古い",
+        "en": "old"
+      }
+    ],
+    "freqRank": 430,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-kao-F",
+    "thai": "เก้า",
+    "syllables": [
+      {
+        "thai": "เก้า",
+        "ipa": "kâw"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "9",
+        "en": "nine"
+      }
+    ],
+    "freqRank": 260,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-yaa-M",
+    "thai": "ยา",
+    "syllables": [
+      {
+        "thai": "ยา",
+        "ipa": "jaa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "薬",
+        "en": "medicine"
+      }
+    ],
+    "freqRank": 380,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-yaa-L",
+    "thai": "อย่า",
+    "syllables": [
+      {
+        "thai": "อย่า",
+        "ipa": "jàa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "〜するな",
+        "en": "don't (imperative)"
+      }
+    ],
+    "freqRank": 210,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-yaa-F",
+    "thai": "ย่า",
+    "syllables": [
+      {
+        "thai": "ย่า",
+        "ipa": "jâa"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "祖母（父方）",
+        "en": "paternal grandmother"
+      }
+    ],
+    "freqRank": 2300,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-suue-F",
+    "thai": "ซื่อ",
+    "syllables": [
+      {
+        "thai": "ซื่อ",
+        "ipa": "sɯ̂ɯ"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "正直な",
+        "en": "honest"
+      }
+    ],
+    "freqRank": 4800,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khaaomai-L",
+    "thai": "ข้าวใหม่",
+    "syllables": [
+      {
+        "thai": "ข้าว",
+        "ipa": "kʰâaw"
+      },
+      {
+        "thai": "ใหม่",
+        "ipa": "màj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "新米",
+        "en": "new rice"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-khaaomai-F",
+    "thai": "ข้าวไหม้",
+    "syllables": [
+      {
+        "thai": "ข้าว",
+        "ipa": "kʰâaw"
+      },
+      {
+        "thai": "ไหม้",
+        "ipa": "mâj"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "焦げたご飯",
+        "en": "burnt rice"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-yaadii-M",
+    "thai": "ยาดี",
+    "syllables": [
+      {
+        "thai": "ยา",
+        "ipa": "jaa"
+      },
+      {
+        "thai": "ดี",
+        "ipa": "dii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "良い薬",
+        "en": "good medicine"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  },
+  {
+    "id": "lex-yaadii-F",
+    "thai": "ย่าดี",
+    "syllables": [
+      {
+        "thai": "ย่า",
+        "ipa": "jâa"
+      },
+      {
+        "thai": "ดี",
+        "ipa": "dii"
+      }
+    ],
+    "senses": [
+      {
+        "ja": "優しい祖母",
+        "en": "kind grandmother"
+      }
+    ],
+    "freqRank": 99000,
+    "freqSource": "seed-estimate",
+    "register": "neutral",
+    "review": {
+      "state": "draft",
+      "notes": "Sample seed; needs native-speaker review."
+    },
+    "isVocabulary": false
+  }
+]
