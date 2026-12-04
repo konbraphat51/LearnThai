@@ -1,0 +1,96 @@
+[
+  {
+    "id": "txt-aunt-01",
+    "seriesId": "series-aunt",
+    "episode": 1,
+    "title": "ป้ากับหมา",
+    "segmented": "ป้า|มี|หมา|ใน|บ้าน| |หมา|สี|ขาว| |ป้า|ให้|ข้าว|หมา| |หมา|กิน|ข้าว",
+    "use": "train",
+    "questions": [
+      {
+        "id": "q1",
+        "promptJa": "おばさんは何を飼っていますか。",
+        "promptEn": "What does the aunt have?",
+        "choices": [
+          { "ja": "犬", "en": "a dog" },
+          { "ja": "馬", "en": "a horse" },
+          { "ja": "魚", "en": "a fish" }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "q2",
+        "promptJa": "犬は何色ですか。",
+        "promptEn": "What color is the dog?",
+        "choices": [
+          { "ja": "白", "en": "white" },
+          { "ja": "黒", "en": "black" },
+          { "ja": "米色", "en": "beige" }
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "txt-aunt-02",
+    "seriesId": "series-aunt",
+    "episode": 2,
+    "title": "ป้าไปตลาด",
+    "segmented": "วันนี้|ร้อน| |ป้า|ไป|ตลาด| |ป้า|ซื้อ|ปลา| |ปลา|ไม่|แพง| |ป้า|กิน|ข้าว|กับ|ปลา",
+    "use": "train",
+    "questions": [
+      {
+        "id": "q1",
+        "promptJa": "おばさんはどこへ行きましたか。",
+        "promptEn": "Where did the aunt go?",
+        "choices": [
+          { "ja": "家", "en": "home" },
+          { "ja": "市場", "en": "the market" },
+          { "ja": "森", "en": "the forest" }
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "promptJa": "魚は高かったですか。",
+        "promptEn": "Was the fish expensive?",
+        "choices": [
+          { "ja": "高かった", "en": "yes" },
+          { "ja": "高くなかった", "en": "no" }
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "txt-assess-01",
+    "seriesId": "series-assess",
+    "episode": 1,
+    "title": "เสื้อขาว",
+    "segmented": "คุณ|ป้า|ขาย|เสื้อ| |เสื้อ|สี|ขาว|สวย|มาก| |ผม|ซื้อ|เสื้อ",
+    "use": "assessment",
+    "questions": [
+      {
+        "id": "q1",
+        "promptJa": "おばさんは何を売っていますか。",
+        "promptEn": "What does the aunt sell?",
+        "choices": [
+          { "ja": "服", "en": "clothes" },
+          { "ja": "魚", "en": "fish" },
+          { "ja": "ご飯", "en": "rice" }
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "q2",
+        "promptJa": "「私」は何をしましたか。",
+        "promptEn": "What did the narrator do?",
+        "choices": [
+          { "ja": "服を買った", "en": "bought a shirt" },
+          { "ja": "服を売った", "en": "sold a shirt" }
+        ],
+        "answerIndex": 0
+      }
+    ]
+  }
+]
