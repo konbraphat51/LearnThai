@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-LearnThai is a skill-based, adaptive Thai learning app for Japanese-speaking adults. It runs in desktop and mobile browsers (iOS Safari, Android Chrome) as an offline-capable PWA.
+LearnThai is a skill-based, adaptive Thai learning app for Japanese-speaking adults. It runs in desktop and mobile browsers (iOS Safari, Android Chrome) as an offline-capable PWA. Phones get a touch layout; wide screens get a sidebar layout and keyboard shortcuts (`1`–`9` answer, `Space` replay, `Enter` next).
 
 Instead of drilling word lists in order, it keeps a separate estimate for each skill:
 
@@ -83,17 +83,17 @@ Pull requests run the same checks and build, without deploying. The build uses a
 
 ## Important commands
 
-| Command                                                                    | Purpose                                                                       |
-| -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| `pnpm dev` / `pnpm dev:phone`                                              | Dev server (local / LAN with HTTPS)                                           |
-| `pnpm build`                                                               | Type-check and build every package (client → `Packages/Client/dist`)          |
-| `pnpm test`                                                                | Unit and integration tests (Vitest)                                           |
-| `pnpm typecheck` / `pnpm lint` / `pnpm format`                             | Static checks and Prettier                                                    |
-| `pnpm e2e`                                                                 | Playwright mobile smoke test (iPhone/Pixel emulation; run `pnpm build` first) |
-| `uv run learnthai build [--version X] [--tts none\|azure]`                 | Build a content pack from `Content/Seeds` (run in `Pipeline/`)                |
-| `uv run learnthai check-tones`                                             | Print PyThaiNLP spelling-derived tones for review                             |
-| `uv run learnthai segment "<thai text>"`                                   | Segment text; unknown words are marked with `?`                               |
-| `uv run --extra analysis learnthai analyze <events.csv> --experiment <id>` | Compare experiment arms in an exported log                                    |
-| `uv run pytest` / `uv run mypy Src` / `uv run ruff check`                  | Pipeline checks                                                               |
+| Command                                                                    | Purpose                                                                                                        |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev` / `pnpm dev:phone`                                              | Dev server (local / LAN with HTTPS)                                                                            |
+| `pnpm build`                                                               | Type-check and build every package (client → `Packages/Client/dist`)                                           |
+| `pnpm test`                                                                | Unit and integration tests (Vitest)                                                                            |
+| `pnpm typecheck` / `pnpm lint` / `pnpm format`                             | Static checks and Prettier                                                                                     |
+| `pnpm e2e`                                                                 | Playwright responsive smoke test (iPhone/Pixel by touch, 1366×768 desktop by keyboard; run `pnpm build` first) |
+| `uv run learnthai build [--version X] [--tts none\|azure]`                 | Build a content pack from `Content/Seeds` (run in `Pipeline/`)                                                 |
+| `uv run learnthai check-tones`                                             | Print PyThaiNLP spelling-derived tones for review                                                              |
+| `uv run learnthai segment "<thai text>"`                                   | Segment text; unknown words are marked with `?`                                                                |
+| `uv run --extra analysis learnthai analyze <events.csv> --experiment <id>` | Compare experiment arms in an exported log                                                                     |
+| `uv run pytest` / `uv run mypy Src` / `uv run ruff check`                  | Pipeline checks                                                                                                |
 
 On Windows, the commands work as written in PowerShell. If Playwright has no browser yet, run `pnpm --filter @learnthai/client exec playwright install chromium` once.

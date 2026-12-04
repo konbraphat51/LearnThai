@@ -122,7 +122,7 @@ classDiagram
 | `Services/AudioRecorder.ts` | MediaRecorder（iOS では `audio/mp4` に切り替え）                                                                                                            |
 | `Services/FileTransfer.ts`  | Web Share API（スマホの共有シート）で書き出し、使えなければダウンロード                                                                                     |
 | `Components/Steps/*`        | ステップの種類ごとに1コンポーネント。`StepHost` が種類で振り分ける                                                                                          |
-| `Components/Common/*`       | セッションの枠、開始ゲート（音声の解放）、再生ボタン、選択肢、フィードバック、固定フッター、タブバー                                                        |
+| `Components/Common/*`       | セッションの枠、開始ゲート（音声の解放）、再生ボタン、選択肢、フィードバック、固定フッター、タブバー／サイドバー                                            |
 | `Components/Progress/*`     | 習熟度ベースの進捗：信用区間つきの知覚ノード、声調の混同行列、規則の BKT                                                                                    |
 | `Views/*`                   | ホーム、セッション、テスト、進捗、設定                                                                                                                      |
 | `I18n/*`                    | vue-i18n のメッセージ（既定は `En.ts`、日本語は `Ja.ts`）                                                                                                   |
@@ -136,6 +136,16 @@ classDiagram
 - ダークモード
 - PWA（アプリ本体とパックを事前キャッシュし、音声はキャッシュ優先）
 - `vite --mode phone` で HTTPS 配信（マイクとサービスワーカーに必要）
+
+PC 対応（`min-width: 1024px` とマウス等のポインタ端末）：
+
+- タブバーを左のサイドバーに変える
+- ホーム・進捗・設定は2列。セッション画面は集中できるよう1列（最大 760px）のままで、選択肢は複数列のグリッド
+- キーボード操作（`Services/KeyboardShortcuts.ts`）：
+  - `1`〜`9`：選択肢を選ぶ（`OptionGrid`）、発話カードでは自己評価
+  - `Space`：そのステップの主な音声を再生（`PlayButton hotkey`）
+  - `Enter`：次へ進む（`StepFooter`）、発話カードでは答えを表示
+- 入力欄やフォーカス中のボタンへのキーはブラウザに任せる。キーの表示と操作のヒントは `(hover: hover) and (pointer: fine)` のときだけ出す
 
 ## 4. シーケンス：1日のセッション
 
@@ -203,5 +213,6 @@ sequenceDiagram
   - 出題生成
   - 複数日の結合テスト（再生の決定性、テストの隔離、文字の解放、1日の新語上限、規則の例語が空でないこと）
 - `Packages/Client/Tests`：実際のパックとメモリ上の IndexedDB で、ストアとランナーを検証します（保存と再読み込み、書き出し・読み込みの冪等性、リセット）。
-- `Packages/Client/E2e/MobileSmoke.mjs`：Playwright で iPhone 13 と Pixel 7 を模擬し、3セッションを通しで操作します。横方向のはみ出しとコンソールエラーを確認し、スクリーンショットを `E2e/Screenshots/` に保存します。
+- `Packages/Client/E2e/ResponsiveSmoke.mjs`：Playwright で iPhone 13 と Pixel 7（タップ操作）、1366×768 の PC（キーボードのみ）を模擬し、それぞれ3セッションを通しで操作します。横方向のはみ出しとコンソールエラーを確認し、キーボードで操作できなかったステップを報告し、スクリーンショットを `E2e/Screenshots/` に保存します。
+- `Packages/Client/Tests/KeyboardShortcuts.test.ts`：数字キーの対応づけと、入力欄・ボタンへのキーの素通し。
 - `Pipeline/Tests`：シードの読み込み、単語分割、声調の照合、未注釈パックの組み立て。

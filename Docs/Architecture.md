@@ -122,7 +122,7 @@ classDiagram
 | `Services/AudioRecorder.ts` | MediaRecorder with MIME fallback (`audio/mp4` on iOS)                                                                                                                         |
 | `Services/FileTransfer.ts`  | Export via the Web Share API (mobile share sheet), falling back to a download                                                                                                 |
 | `Components/Steps/*`        | One component per step type; `StepHost` dispatches by type                                                                                                                    |
-| `Components/Common/*`       | Session shell, start gate (audio unlock), play button, option grid, feedback, sticky footer, tab bar                                                                          |
+| `Components/Common/*`       | Session shell, start gate (audio unlock), play button, option grid, feedback, sticky footer, tab bar / sidebar                                                                |
 | `Components/Progress/*`     | Mastery-based progress: perception nodes with credible intervals, tone confusion matrix, rule BKT bars                                                                        |
 | `Views/*`                   | Home, Session, Assessment, Progress, Settings                                                                                                                                 |
 | `I18n/*`                    | vue-i18n messages (`En.ts` is the default, `Ja.ts` the localization)                                                                                                          |
@@ -136,6 +136,16 @@ Mobile considerations:
 - dark mode
 - a PWA with a precached app shell and packs, and cache-first audio
 - `vite --mode phone` serves HTTPS, which the microphone and the service worker need
+
+Desktop considerations (`min-width: 1024px` and pointer devices):
+
+- the tab bar becomes a left sidebar
+- home, progress and settings use two columns; session screens stay in one focused column (max 760 px), with options in a multi-column grid
+- keyboard shortcuts via `Services/KeyboardShortcuts.ts`:
+  - `1`–`9` choose an option (`OptionGrid`) or a self-rating (speak card)
+  - `Space` replays the step's main audio (`PlayButton hotkey`)
+  - `Enter` continues (`StepFooter`) or reveals the answer (speak card)
+- keys on focused inputs and buttons are left to the browser; key badges and a hint line appear only with `(hover: hover) and (pointer: fine)`
 
 ## 4. Sequence: one daily session
 
@@ -203,5 +213,6 @@ The assessment follows the same path with `isAssessment: true`. `LearnerModelUpd
   - generators
   - a multi-day integration test: replay determinism, assessment isolation, the script unlock, the daily new-word cap, and non-empty rule examples
 - `Packages/Client/Tests`: the store and runner against the real pack with in-memory IndexedDB, covering persistence and reload, export/import idempotence, and reset.
-- `Packages/Client/E2e/MobileSmoke.mjs`: Playwright with iPhone 13 and Pixel 7 emulation. It clicks through three sessions, checks for horizontal overflow and console errors, and saves screenshots to `E2e/Screenshots/`.
+- `Packages/Client/E2e/ResponsiveSmoke.mjs`: Playwright with iPhone 13 and Pixel 7 emulation (tapping) and a 1366×768 desktop (keyboard only). Each target runs three sessions. The script checks for horizontal overflow and console errors, reports steps the keyboard could not drive, and saves screenshots to `E2e/Screenshots/`.
+- `Packages/Client/Tests/KeyboardShortcuts.test.ts`: digit mapping, and passing keys through to native controls.
 - `Pipeline/Tests`: seed loading, segmentation, tone cross-check and the raw-pack builder.

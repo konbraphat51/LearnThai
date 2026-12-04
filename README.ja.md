@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-LearnThai は、日本語を母語とする成人向けのタイ語学習アプリです。技能ごとに習熟度を推定し、それに合わせて出題を変えます。PCとスマートフォンのブラウザ（iOS Safari・Android Chrome）でオフライン対応の PWA として動きます。
+LearnThai は、日本語を母語とする成人向けのタイ語学習アプリです。技能ごとに習熟度を推定し、それに合わせて出題を変えます。PCとスマートフォンのブラウザ（iOS Safari・Android Chrome）でオフライン対応の PWA として動きます。スマホはタッチ操作向けの画面、PC などの横長の画面はサイドバー付きの画面になり、キーボードでも操作できます（`1`〜`9` で回答、`Space` で再生、`Enter` で次へ）。
 
 単語リストを順番にこなすのではなく、次の技能をそれぞれ別に推定します。
 
@@ -94,17 +94,17 @@ pnpm dev            # または pnpm dev:phone
 
 ## 主なコマンド
 
-| コマンド                                                                   | 用途                                                                                  |
-| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| `pnpm dev` / `pnpm dev:phone`                                              | 開発サーバ（ローカル／LAN 向け HTTPS）                                                |
-| `pnpm build`                                                               | 全パッケージの型検査とビルド（クライアントは `Packages/Client/dist`）                 |
-| `pnpm test`                                                                | 単体・結合テスト（Vitest）                                                            |
-| `pnpm typecheck` / `pnpm lint` / `pnpm format`                             | 静的検査と Prettier                                                                   |
-| `pnpm e2e`                                                                 | Playwright によるスマホ表示のスモークテスト（iPhone/Pixel を模擬。先に `pnpm build`） |
-| `uv run learnthai build [--version X] [--tts none\|azure]`                 | `Content/Seeds` から教材パックを作る（`Pipeline/` で実行）                            |
-| `uv run learnthai check-tones`                                             | PyThaiNLP が綴りから求めた声調を確認用に表示                                          |
-| `uv run learnthai segment "<タイ語>"`                                      | 単語分割（未知語は `?` 付き）                                                         |
-| `uv run --extra analysis learnthai analyze <events.csv> --experiment <id>` | 書き出したログで実験条件を比較                                                        |
-| `uv run pytest` / `uv run mypy Src` / `uv run ruff check`                  | パイプラインの検査                                                                    |
+| コマンド                                                                   | 用途                                                                                                                 |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev` / `pnpm dev:phone`                                              | 開発サーバ（ローカル／LAN 向け HTTPS）                                                                               |
+| `pnpm build`                                                               | 全パッケージの型検査とビルド（クライアントは `Packages/Client/dist`）                                                |
+| `pnpm test`                                                                | 単体・結合テスト（Vitest）                                                                                           |
+| `pnpm typecheck` / `pnpm lint` / `pnpm format`                             | 静的検査と Prettier                                                                                                  |
+| `pnpm e2e`                                                                 | Playwright による表示のスモークテスト（iPhone/Pixel はタップ、1366×768 の PC はキーボードで操作。先に `pnpm build`） |
+| `uv run learnthai build [--version X] [--tts none\|azure]`                 | `Content/Seeds` から教材パックを作る（`Pipeline/` で実行）                                                           |
+| `uv run learnthai check-tones`                                             | PyThaiNLP が綴りから求めた声調を確認用に表示                                                                         |
+| `uv run learnthai segment "<タイ語>"`                                      | 単語分割（未知語は `?` 付き）                                                                                        |
+| `uv run --extra analysis learnthai analyze <events.csv> --experiment <id>` | 書き出したログで実験条件を比較                                                                                       |
+| `uv run pytest` / `uv run mypy Src` / `uv run ruff check`                  | パイプラインの検査                                                                                                   |
 
 Windows の PowerShell でも上記のまま動きます。Playwright のブラウザが入っていない場合は、最初に一度 `pnpm --filter @learnthai/client exec playwright install chromium` を実行してください。
