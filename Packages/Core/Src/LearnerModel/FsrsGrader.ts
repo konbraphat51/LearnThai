@@ -2,7 +2,7 @@
  * Derives FSRS ratings from answers instead of self-ratings (design 4-2), using per-kind response-time medians.
  * @packageDocumentation
  */
-import { Rating } from 'ts-fsrs';
+import { Rating, type Grade } from 'ts-fsrs';
 
 /** Grading thresholds. */
 export interface FsrsGradingConfig {
@@ -38,7 +38,7 @@ export class FsrsGrader {
   constructor(private readonly _config: FsrsGradingConfig) {}
 
   /** Grades one answer given recent correct RTs of the same card kind. */
-  gradeAnswer(answer: GradedAnswer, recentCorrectRts: readonly number[]): Rating {
+  gradeAnswer(answer: GradedAnswer, recentCorrectRts: readonly number[]): Grade {
     if (!answer.isCorrect) return Rating.Again;
     if (answer.hintUsed) return Rating.Hard;
     if (recentCorrectRts.length < this._config.minRtSamples) return Rating.Good;
