@@ -50,6 +50,7 @@ export default {
     quitConfirm: 'セッションを中断しますか？ここまでの回答は保存されています。',
     empty: '今は練習する項目がありません。',
     stepOf: '{n} / {total}',
+    keyboardHint: 'キーボード：1〜9 で回答 · Space で再生 · Enter で次へ',
   },
   audio: { play: '再生', replay: 'もう一度', blocked: '「再生」をタップしてください。', unavailable: 'この端末では音声を再生できません。' },
   feedback: { correct: '正解', incorrect: '不正解', correctAnswer: '正解：{answer}', yourAnswer: 'あなたの回答：{answer}', contrast: '正解の音 → 選んだ音 の順に再生', generated: '自動生成の内容です。誤りを含む可能性があります。' },

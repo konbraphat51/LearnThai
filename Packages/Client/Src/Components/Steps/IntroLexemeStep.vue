@@ -5,7 +5,7 @@
       <LexemeLabel :lexeme-id="step.lexemeId" force-ipa large />
       <p v-if="lexeme.classifier" class="step__note muted">{{ $t('intro.classifier', { c: lexeme.classifier }) }}</p>
       <div class="step__talkers">
-        <PlayButton :cue="step.audio" :label="$t('intro.voice', { n: 1 })" autoplay />
+        <PlayButton :cue="step.audio" hotkey :label="$t('intro.voice', { n: 1 })" autoplay />
         <PlayButton v-if="secondCue" :cue="secondCue" :label="$t('intro.voice', { n: 2 })" />
       </div>
     </div>

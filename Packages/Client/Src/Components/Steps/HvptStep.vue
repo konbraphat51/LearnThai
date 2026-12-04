@@ -1,7 +1,7 @@
 <template>
   <section class="step stack">
     <p class="step__prompt">{{ $t('hvpt.prompt') }}</p>
-    <PlayButton :cue="trial.audio" autoplay large @ended="markAudioEnd" />
+    <PlayButton :cue="trial.audio" autoplay large hotkey @ended="markAudioEnd" />
     <OptionGrid :options="options" :selected-id="selectedId" :correct-id="trial.targetId" :revealed="isRevealed" :columns="options.length > 3 ? 2 : 1" @select="answerWith" />
     <FeedbackPanel v-if="isRevealed" :is-correct="isCorrect">
       <p v-if="!isCorrect">{{ $t('feedback.contrast') }}</p>

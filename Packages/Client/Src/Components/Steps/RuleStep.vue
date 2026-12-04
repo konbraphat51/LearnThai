@@ -11,7 +11,7 @@
       <ol class="step__derivation">
         <li v-for="line in derivation" :key="line">{{ line }}</li>
       </ol>
-      <PlayButton :cue="exercise.audio" autoplay />
+      <PlayButton :cue="exercise.audio" autoplay hotkey />
     </FeedbackPanel>
     <StepFooter v-if="isRevealed" @next="$emit('done')" />
   </section>

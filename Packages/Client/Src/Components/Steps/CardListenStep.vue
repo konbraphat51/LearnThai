@@ -1,7 +1,7 @@
 <template>
   <section class="step stack">
     <p class="step__prompt">{{ $t('listen.prompt') }}</p>
-    <PlayButton :cue="task.audio" autoplay large @ended="markAudioEnd" />
+    <PlayButton :cue="task.audio" autoplay large hotkey @ended="markAudioEnd" />
     <OptionGrid :options="options" :selected-id="selectedId" :correct-id="task.correctOptionId" :revealed="isRevealed" :columns="2" @select="answerWith" />
     <FeedbackPanel v-if="isRevealed" :is-correct="isCorrect">
       <LexemeLabel :lexeme-id="task.lexemeId" force-ipa />

@@ -7,6 +7,7 @@
     </header>
     <div class="shell__bar" role="progressbar" :aria-valuenow="runner.position" :aria-valuemax="runner.steps.length"><span :style="{ width: `${progressPercent}%` }"></span></div>
     <StepHost v-if="runner.current" :step="runner.current.step" :position="runner.position" :runner="runner" @done="advance" />
+    <p v-if="runner.current" class="shell__keys muted">{{ $t('session.keyboardHint') }}</p>
     <div v-else class="card stack shell__summary">
       <h2>{{ $t(runner.isAssessment ? 'session.assessmentFinished' : 'session.finished') }}</h2>
       <p v-if="scored.length > 0">{{ $t('session.accuracy', { pct: accuracyPercent }) }} · {{ $t('session.answered', { n: scored.length }) }}</p>
@@ -109,6 +110,19 @@ export default defineComponent({
   height: 100%;
   background: var(--color-primary);
   transition: width 0.2s;
+}
+
+.shell__keys {
+  display: none;
+  margin: 0;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .shell__keys {
+    display: block;
+  }
 }
 
 .shell__summary {

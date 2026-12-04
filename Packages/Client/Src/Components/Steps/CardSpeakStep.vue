@@ -10,10 +10,13 @@
     <button v-if="!isRevealed" type="button" class="button button--block" @click="reveal">{{ $t('speak.reveal') }}</button>
     <div v-else class="card stack">
       <LexemeLabel :lexeme-id="task.lexemeId" force-ipa :show-meaning="false" large />
-      <PlayButton :cue="task.audio" autoplay :label="$t('speak.playModel')" />
+      <PlayButton :cue="task.audio" autoplay hotkey :label="$t('speak.playModel')" />
       <p class="step__prompt">{{ $t('speak.rate') }}</p>
       <div class="step__ratings">
-        <button v-for="rating in ratings" :key="rating" type="button" class="button" @click="rateWith(rating)">{{ $t(`speak.ratings.${rating}`) }}</button>
+        <button v-for="rating in ratings" :key="rating" type="button" class="button" @click="rateWith(rating)">
+          <kbd class="step__key" aria-hidden="true">{{ rating }}</kbd
+          >{{ $t(`speak.ratings.${rating}`) }}
+        </button>
       </div>
     </div>
   </section>
@@ -27,6 +30,7 @@ import LexemeLabel from '../Common/LexemeLabel.vue';
 import PlayButton from '../Common/PlayButton.vue';
 import { AudioRecorder, checkRecordingSupported } from '../../Services/AudioRecorder.ts';
 import { getLearnerStore } from '../../Services/LearnerStore.ts';
+import { listenShortcut, readDigitIndex } from '../../Services/KeyboardShortcuts.ts';
 import type { SessionRunner } from '../../Services/SessionRunner.ts';
 
 export default defineComponent({
@@ -40,13 +44,27 @@ export default defineComponent({
   },
   emits: ['done'],
   data() {
-    return { isRevealed: false, isRecording: false, recording: null as Blob | null, recorder: markRaw(new AudioRecorder()), canRecord: checkRecordingSupported(), startedAt: performance.now(), ratings: [1, 2, 3, 4] as const };
+    return { isRevealed: false, isRecording: false, recording: null as Blob | null, recorder: markRaw(new AudioRecorder()), canRecord: checkRecordingSupported(), startedAt: performance.now(), ratings: [1, 2, 3, 4] as const, isSubmitting: false, removeShortcut: null as (() => void) | null };
   },
   computed: {
     meaning(): string {
       const store = getLearnerStore();
       return store.formatMeaning(store.index.getLexeme(this.task.lexemeId));
     },
+  },
+  mounted() {
+    // Enter reveals the answer; 1-4 rate it once revealed
+    this.removeShortcut = listenShortcut((event) => {
+      if (!this.isRevealed) return event.key === 'Enter' ? (this.reveal(), true) : false;
+      const index = readDigitIndex(event);
+      const rating = index === null ? undefined : this.ratings[index];
+      if (!rating) return false;
+      void this.rateWith(rating);
+      return true;
+    });
+  },
+  beforeUnmount() {
+    this.removeShortcut?.();
   },
   methods: {
     async toggleRecording(): Promise<void> {
@@ -70,6 +88,8 @@ export default defineComponent({
       this.isRevealed = true;
     },
     async rateWith(rating: 1 | 2 | 3 | 4): Promise<void> {
+      if (this.isSubmitting) return;
+      this.isSubmitting = true;
       await this.runner.submitAnswer(this.runner.factory.evaluateSpeakRating(this.task, rating), performance.now() - this.startedAt);
       this.$emit('done');
     },
@@ -78,6 +98,19 @@ export default defineComponent({
 </script>
 
 <style scoped>
+.step__key {
+  display: none;
+  margin-right: 6px;
+  color: var(--color-text-muted);
+  font: 600 0.7rem var(--font-ui);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .step__key {
+    display: inline;
+  }
+}
+
 .step__prompt {
   margin: 0;
   text-align: center;

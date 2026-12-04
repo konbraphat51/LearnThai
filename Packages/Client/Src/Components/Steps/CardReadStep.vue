@@ -5,7 +5,7 @@
     <OptionGrid :options="options" :selected-id="selectedId" :correct-id="task.correctOptionId" :revealed="isRevealed" :columns="2" @select="answerWith" />
     <FeedbackPanel v-if="isRevealed" :is-correct="isCorrect">
       <p>{{ meaning }}</p>
-      <PlayButton :cue="task.audio" autoplay />
+      <PlayButton :cue="task.audio" autoplay hotkey />
     </FeedbackPanel>
     <StepFooter v-if="isRevealed" @next="$emit('done')" />
   </section>

@@ -14,6 +14,7 @@
 import { defineComponent, type PropType } from 'vue';
 import type { AudioCue } from '@learnthai/core';
 import type { PlaybackResult } from '../../Services/AudioPlayer.ts';
+import { listenShortcut } from '../../Services/KeyboardShortcuts.ts';
 import { getLearnerStore } from '../../Services/LearnerStore.ts';
 
 export default defineComponent({
@@ -27,10 +28,12 @@ export default defineComponent({
     large: { type: Boolean, default: false },
     /** Optional text label. */
     label: { type: String, default: '' },
+    /** Replay with the Space key (one primary player per step). */
+    hotkey: { type: Boolean, default: false },
   },
   emits: ['ended'],
   data() {
-    return { isPlaying: false, hasPlayed: false, status: 'idle' as PlaybackResult | 'idle' };
+    return { isPlaying: false, hasPlayed: false, status: 'idle' as PlaybackResult | 'idle', removeShortcut: null as (() => void) | null };
   },
   watch: {
     cue() {
@@ -39,9 +42,11 @@ export default defineComponent({
     },
   },
   mounted() {
+    if (this.hotkey) this.removeShortcut = listenShortcut((event) => (event.key === ' ' ? (void this.playNow(), true) : false));
     if (this.autoplay) void this.playNow();
   },
   beforeUnmount() {
+    this.removeShortcut?.();
     getLearnerStore().audio.stopAudio();
   },
   methods: {

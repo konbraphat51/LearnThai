@@ -50,6 +50,7 @@ export default {
     quitConfirm: 'Quit this session? Answers so far are saved.',
     empty: 'Nothing to practice right now.',
     stepOf: '{n} / {total}',
+    keyboardHint: 'Keyboard: 1–9 answer · Space replay · Enter next',
   },
   audio: { play: 'Play', replay: 'Replay', blocked: 'Tap Play to hear the audio.', unavailable: 'Audio is not available on this device.' },
   feedback: { correct: 'Correct', incorrect: 'Not quite', correctAnswer: 'Answer: {answer}', yourAnswer: 'Your answer: {answer}', contrast: 'Listen: correct, then your choice', generated: 'Generated content — may contain errors.' },

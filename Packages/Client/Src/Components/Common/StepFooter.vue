@@ -7,6 +7,7 @@
 <script lang="ts">
 // Sticky bottom action button inside thumb reach.
 import { defineComponent } from 'vue';
+import { listenShortcut } from '../../Services/KeyboardShortcuts.ts';
 
 export default defineComponent({
   name: 'StepFooter',
@@ -17,6 +18,19 @@ export default defineComponent({
     disabled: { type: Boolean, default: false },
   },
   emits: ['next'],
+  data() {
+    return { removeShortcut: null as (() => void) | null };
+  },
+  mounted() {
+    this.removeShortcut = listenShortcut((event) => {
+      if (event.key !== 'Enter' || this.disabled) return false;
+      this.$emit('next');
+      return true;
+    });
+  },
+  beforeUnmount() {
+    this.removeShortcut?.();
+  },
 });
 </script>
 
